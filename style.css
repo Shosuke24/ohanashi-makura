@@ -23,11 +23,22 @@ nav a { color: var(--sub); text-decoration: none; margin-left: 14px; font-size: 
 .hero h1 { font-size: 34px; margin: 18px 0 6px; font-weight: normal; }
 .lead { color: var(--sub); font-size: 17px; }
 .note { color: var(--moon); font-size: 14px; }
+/* App Store のバッジは Apple の配布物そのまま（img/app-store-badge-*.svg）。色・形を変えず、高さ 40px 以上・まわりに高さの 1/4 以上の余白 */
 .store { text-align: center; margin: 8px 0 28px; }
-.store-btn { display: inline-block; padding: 12px 28px; border-radius: 999px; background: var(--moon); color: var(--night0);
-  text-decoration: none; font-size: 16px; box-shadow: 0 0 32px rgba(255,227,160,.35); }
-.store-btn:hover { filter: brightness(1.06); }
-.store-en { display: inline-block; margin-top: 8px; color: var(--sub); font-size: 13px; }
+.store.store-left { text-align: left; margin: 12px 0 0; }
+.badge { display: inline-block; padding: 14px; line-height: 0; }
+.badge img { display: block; height: 56px; width: auto; }
+.store-left .badge { padding: 11px 0; }
+.store-left .badge img { height: 44px; }
+.badge:hover img { filter: brightness(1.15); }
+.faq { margin-top: 44px; }
+.faq h2 { font-weight: normal; font-size: 22px; color: var(--moon); text-align: center; margin: 0 0 14px; }
+.faq summary { font-size: 16px; }
+.faq details p { margin: 8px 0 2px; font-size: 15px; opacity: .92; }
+.faq .more { text-align: center; color: var(--sub); font-size: 14px; margin-top: 14px; }
+.cta { text-align: center; margin-top: 40px; }
+.cta .store { margin-bottom: 0; }
+.hint { color: var(--sub); font-size: 13px; margin: 0; }
 .covers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 28px 0; }
 .covers img { width: 100%; border-radius: 16px; display: block; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 20px; }
