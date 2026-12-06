@@ -7,6 +7,30 @@
 <link rel="stylesheet" href="style.css">
 <title>おはなしまくら — 音だけで流せる、ねる前の読み聞かせ</title>
 <meta name="description" content="ボタンひとつで、赤ちゃん・子どもの寝かしつけに読み聞かせを流せる iPhone / iPad アプリ。オリジナルのおはなし・日本のむかしばなし・世界のおはなし 28 話。おやすみタイマーと環境音つき。">
+<!-- iPhone の Safari で、ページの上に App Store へのバナーを出す -->
+<meta name="apple-itunes-app" content="app-id=6840607574">
+<meta name="theme-color" content="#090d23">
+<link rel="apple-touch-icon" href="img/icon.png">
+<!-- SNS・メッセージアプリ・AI の回答で出る共有カード（画像は img/og.jpg・1200x630） -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="おはなしまくら">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://ohanashi-makura.kitto.company/">
+<meta property="og:title" content="おはなしまくら — 音だけで流せる、ねる前の読み聞かせ">
+<meta property="og:description" content="ボタンひとつで、赤ちゃん・子どもの寝かしつけに読み聞かせ。オリジナルのおはなし・日本のむかしばなし・世界のおはなし 28 話と、おやすみタイマー・環境音。iPhone・iPad 向け・無料。">
+<meta property="og:image" content="https://ohanashi-makura.kitto.company/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="おはなしまくら — 音だけで流せる、ねる前の読み聞かせ">
+<meta name="twitter:card" content="summary_large_image">
+<!-- アクセス解析（Google アナリティクス 4）。説明は privacy.html の「このウェブサイトのアクセス解析」 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QWNHR9QNVB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QWNHR9QNVB');
+</script>
 <!-- ai:start（AI・検索エンジン向けの情報: canonical・llms.txt・構造化データ） -->
 <link rel="canonical" href="https://ohanashi-makura.kitto.company/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -88,11 +112,17 @@
       "about": {
         "@id": "https://ohanashi-makura.kitto.company/#app"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-05",
       "description": "ボタンひとつで、赤ちゃん・子どもの寝かしつけに読み聞かせを流せる iPhone / iPad アプリ。オリジナルのおはなし・日本のむかしばなし・世界のおはなし 28 話。おやすみタイマーと環境音つき。",
       "@type": "WebPage",
       "mainEntity": {
         "@id": "https://ohanashi-makura.kitto.company/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://ohanashi-makura.kitto.company/img/og.jpg",
+        "width": 1200,
+        "height": 630
       }
     },
     {
@@ -106,19 +136,78 @@
       "url": "https://kitto.company/",
       "logo": "https://kitto.company/apple-touch-icon.png",
       "email": "hello@kitto.company"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ohanashi-makura.kitto.company/#faq",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://ohanashi-makura.kitto.company/#website"
+      },
+      "about": {
+        "@id": "https://ohanashi-makura.kitto.company/#app"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "おはなしまくらとは、どんなアプリですか？",
+          "inLanguage": "ja",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "おはなしまくら（Ohanashi Makura）は、赤ちゃん・子どもの寝かしつけに、ボタンひとつで読み聞かせを「音だけ」で流せる iPhone・iPad アプリです。0 さいから聞ける「ねんねのおはなし」、オリジナルの「ゆめのおはなし」、日本のむかしばなし、世界のおはなしの 28 話を、やさしいこえで読み上げます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "何歳から聞けますか？",
+          "inLanguage": "ja",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "0 さいからは、3 分ほどのみじかくて静かな「ねんねのおはなし」が聞けます。ゆめのおはなし・日本のむかしばなし・世界のおはなしは 3〜4 さいからが目安です。「こんやのおはなし」は、せっていで選んだ年ごろ（0〜2 さい／3 さい〜）に合うおはなしを流します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "インターネットにつながらなくても聞けますか？",
+          "inLanguage": "ja",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。28 話のおはなしと環境音はすべてアプリの中に入っているので、機内モードや電波の届きにくい場所でも聞けます。帰省先や旅先の寝かしつけにも使えます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "寝たあとは、自動で止まりますか？",
+          "inLanguage": "ja",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。おやすみタイマーで 15・30・45・60 分か「このおはなしで おしまい」を選べます。時間になると、こえが 20 秒ほどかけてゆっくり小さくなって止まるので、急に音が切れることはありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "画面を消したり、ロックしたりしても聞けますか？",
+          "inLanguage": "ja",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。画面を消しても、ロックしても流れ続けます。ロック画面やイヤホンのボタンで、一時停止・再開・次のおはなしへの操作ができます。画面を真っ黒にして部屋を明るくしない「まっくらモード」もあります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "こわい場面はありませんか？",
+          "inLanguage": "ja",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "寝る前に聞くおはなしなので、こわい場面はやわらかく書き直しています。むかしばなしや世界のおはなしも、筋はそのままに新しく書いた文章で、どのおはなしも「おやすみなさい。」で終わります。"
+          }
+        }
+      ]
     }
   ]
 }
 </script>
 <!-- ai:end -->
-<!-- アクセス解析（Google アナリティクス 4）。説明は privacy.html の「このウェブサイトのアクセス解析」 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-QWNHR9QNVB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-QWNHR9QNVB');
-</script>
 </head>
 <body>
 <div class="wrap">
@@ -132,7 +221,7 @@
     <p class="lead">ボタンひとつで、ねる前の読み聞かせ。<br>画面を見なくても、こえだけで楽しめます。</p>
     <p class="note">iPhone・iPad 向け・無料・広告なし</p>
   </div>
-  <p class="store"><a class="store-btn" href="https://apps.apple.com/jp/app/id6840607574">App Store でダウンロード（無料）</a></p>
+  <p class="store"><a class="badge" href="https://apps.apple.com/jp/app/id6840607574"><img src="img/app-store-badge-ja.svg" alt="App Store からダウンロード" width="152" height="56"></a></p>
   <div class="covers">
     <img src="img/nenne-hitsuji-ippiki.jpg" alt="ひつじが いっぴき">
     <img src="img/yume-yoru-no-panya.jpg" alt="よるだけひらくパンやさん">
@@ -147,10 +236,31 @@
     <div class="card"><h3>画面を消しても</h3><p>ロックしても流れ続け、ロック画面から操作できます。まっくらモードも。</p></div>
     <div class="card"><h3>あんしん</h3><p>通信なし・アカウントなし・広告なし。データは集めません。</p></div>
   </section>
-  <p class="store"><a class="store-btn" href="https://apps.apple.com/jp/app/id6840607574">App Store でダウンロード（無料）</a><br><a class="store-en" href="https://apps.apple.com/jp/app/id6840607574">Download on the App Store</a></p>
+  <!-- よくある質問: 文を変えたら、kitto-company-site の tools/app_sites_ai.py を流して JSON-LD（FAQPage）を同じ文にそろえる。llms.txt も直す -->
+  <section class="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">よくある質問</h2>
+    <details><summary>おはなしまくらとは、どんなアプリですか？</summary>
+      <p>おはなしまくら（Ohanashi Makura）は、赤ちゃん・子どもの寝かしつけに、ボタンひとつで読み聞かせを「音だけ」で流せる iPhone・iPad アプリです。0 さいから聞ける「ねんねのおはなし」、オリジナルの「ゆめのおはなし」、日本のむかしばなし、世界のおはなしの 28 話を、やさしいこえで読み上げます。</p></details>
+    <details><summary>何歳から聞けますか？</summary>
+      <p>0 さいからは、3 分ほどのみじかくて静かな「ねんねのおはなし」が聞けます。ゆめのおはなし・日本のむかしばなし・世界のおはなしは 3〜4 さいからが目安です。「こんやのおはなし」は、せっていで選んだ年ごろ（0〜2 さい／3 さい〜）に合うおはなしを流します。</p></details>
+    <details><summary>インターネットにつながらなくても聞けますか？</summary>
+      <p>はい。28 話のおはなしと環境音はすべてアプリの中に入っているので、機内モードや電波の届きにくい場所でも聞けます。帰省先や旅先の寝かしつけにも使えます。</p></details>
+    <details><summary>寝たあとは、自動で止まりますか？</summary>
+      <p>はい。おやすみタイマーで 15・30・45・60 分か「このおはなしで おしまい」を選べます。時間になると、こえが 20 秒ほどかけてゆっくり小さくなって止まるので、急に音が切れることはありません。</p></details>
+    <details><summary>画面を消したり、ロックしたりしても聞けますか？</summary>
+      <p>はい。画面を消しても、ロックしても流れ続けます。ロック画面やイヤホンのボタンで、一時停止・再開・次のおはなしへの操作ができます。画面を真っ黒にして部屋を明るくしない「まっくらモード」もあります。</p></details>
+    <details><summary>こわい場面はありませんか？</summary>
+      <p>寝る前に聞くおはなしなので、こわい場面はやわらかく書き直しています。むかしばなしや世界のおはなしも、筋はそのままに新しく書いた文章で、どのおはなしも「おやすみなさい。」で終わります。</p></details>
+    <p class="more">ほかの質問とお問い合わせは<a href="support.html">サポート</a>へ。</p>
+  </section>
+  <section class="cta">
+    <p class="store"><a class="badge" href="https://apps.apple.com/jp/app/id6840607574"><img src="img/app-store-badge-ja.svg" alt="App Store からダウンロード" width="152" height="56"></a></p>
+    <p class="hint">App Store で「おはなしまくら」と検索しても見つかります。</p>
+  </section>
   <section class="doc">
     <h2>English</h2>
     <p class="en">Ohanashi Makura (“story pillow”) plays gentle Japanese bedtime stories with one tap — 28 stories including original tales, Japanese folk tales and world classics, retold for bedtime. With a sleep timer that fades the voice out, soft background sounds, and a dark screen mode. No ads, no accounts, no data collection. Narration is in Japanese.</p>
+    <p class="store store-left" lang="en"><a class="badge" href="https://apps.apple.com/app/id6840607574"><img src="img/app-store-badge-en.svg" alt="Download on the App Store" width="132" height="44"></a></p>
   </section>
   <footer>© 2026 おはなしまくら（Ohanashi Makura）</footer>
 </div>
