@@ -4,7 +4,7 @@
 
 - 提供: kitto（きっと）のファミリー事業 — https://kitto.company/
 - 対応: iPhone・iPad（App Store の表示では iOS 17.0 以降）
-- 料金: 無料（アカウントなし・課金なし）。バージョン 1.1.0 からは、止めていたおはなしを画面のボタンから再開するときに、ときどき全画面の広告が出る（音は出ない・おはなしを流している間は出ない・子ども向けの設定）
+- 料金: 無料（アカウントなし・課金なし）。バージョン 1.1.0 からは、止めていたおはなしを昼に画面のボタンから再開するときに、ときどき全画面の広告が出る（音は出ない・おはなしを流している間は出ない・子ども向けの設定）。バージョン 1.1.1 からは、夜（18 時〜朝 6 時）と画面を暗くしているとき・まっくらモードのあとは出ない
 - 入手: App Store（https://apps.apple.com/jp/app/id6840607574）
 - 公式サイト: https://ohanashi-makura.kitto.company/
 - お問い合わせ: GitHub の Issues（https://github.com/Shosuke24/ohanashi-makura/issues）、または ohanashi-makura@kitto.company
@@ -14,7 +14,7 @@
 
 - [トップ](https://ohanashi-makura.kitto.company/): アプリの紹介・よくある質問・App Store へのリンク
 - [サポート](https://ohanashi-makura.kitto.company/support.html): よくある質問とお問い合わせ
-- [プライバシーポリシー](https://ohanashi-makura.kitto.company/privacy.html): 扱う情報
+- [プライバシーポリシー](https://ohanashi-makura.kitto.company/privacy.html): 扱う情報（広告の SDK が Google に送る情報・端末の中だけに保存するもの）
 
 ## できること
 
@@ -25,7 +25,7 @@
 - まっくらモード: 画面を真っ黒にして明るさも下げ、部屋を明るくしない（画面を 2 回タップで戻る）
 - おきにいり、途中まで聞いた位置の記憶、読む速さの設定
 - おはなしはすべてアプリの中に入っていて、インターネットにつながらなくても聞ける
-- アカウントやログインはなく、開発者がお子さまや保護者の情報を受け取ることはない。マイク・カメラ・写真・連絡先・位置情報は使わない
+- アカウントやログインはなく、開発者がお子さまや保護者の情報を受け取ることはない。マイク・カメラ・写真・連絡先・位置情報サービス（GPS）は使わない
 
 ## 10 話のおはなし
 
@@ -55,7 +55,7 @@
 
 ## よくある質問
 
-- 無料ですか？ — 無料です。アカウントも課金もありません。バージョン 1.1.0 からは、止めていたおはなしを画面から再開するときに、ときどき広告が出ます（音は出ません）。
+- 無料ですか？ — 無料です。アカウントも課金もありません。バージョン 1.1.0 からは、止めていたおはなしを昼に画面から再開するときに、ときどき広告が出ます（音は出ません）。夜（18 時〜朝 6 時）は出ません。
 - 画面を消しても流れますか？ — はい。ロックしても流れ続け、ロック画面やイヤホンのボタンで操作できます。
 - 何歳から使えますか？ — 0 さいからは、3 分ほどのみじかくて静かな「ねんねのおはなし」が聞けます。ゆめのおはなし・むかしばなし・世界のおはなしは 3 さいからが目安です。
 - 寝たあとに勝手に止まりますか？ — おやすみタイマーで、15・30・45・60 分か「このおはなしで おしまい」を選べます。最後は声が 20 秒ほどかけてゆっくり小さくなって止まります。
@@ -66,4 +66,4 @@
 
 ## English summary
 
-Ohanashi Makura ("story pillow") is a free iPhone and iPad app by kitto (https://kitto.company/) that plays gentle Japanese bedtime stories with one tap, audio only, so children can fall asleep without looking at a screen. It has 10 stories: sleepy stories for babies from age 0, original dream stories, Japanese folk tales (Kasa Jizo, Omusubi Kororin) and world classics (The Giant Turnip, The North Wind and the Sun), all newly written for bedtime. Features include "tonight's stories" that play age-appropriate stories in a row, a sleep timer (15–60 minutes or "end after this story") that slowly fades the voice out, soft background sounds such as rain, waves and womb sounds, lock-screen and earphone controls, and a dark screen mode. No account and no in-app purchases; from version 1.1.0 a muted ad may occasionally appear when a paused story is resumed from the screen; stories are built in and play offline. Narration is in Japanese. App Store: https://apps.apple.com/jp/app/id6840607574
+Ohanashi Makura ("story pillow") is a free iPhone and iPad app by kitto (https://kitto.company/) that plays gentle Japanese bedtime stories with one tap, audio only, so children can fall asleep without looking at a screen. It has 10 stories: sleepy stories for babies from age 0, original dream stories, Japanese folk tales (Kasa Jizo, Omusubi Kororin) and world classics (The Giant Turnip, The North Wind and the Sun), all newly written for bedtime. Features include "tonight's stories" that play age-appropriate stories in a row, a sleep timer (15–60 minutes or "end after this story") that slowly fades the voice out, soft background sounds such as rain, waves and womb sounds, lock-screen and earphone controls, and a dark screen mode. No account and no in-app purchases; from version 1.1.0 a muted ad may occasionally appear when a paused story is resumed from the screen during the day, and from version 1.1.1 no ads are shown from 6 PM to 6 AM or while the screen is dimmed; stories are built in and play offline. Narration is in Japanese. App Store: https://apps.apple.com/jp/app/id6840607574
